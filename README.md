@@ -30,7 +30,7 @@ gcm-print automates the creation of professionally formatted, printable PDF file
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/gcm-print.git
+git clone https://github.com/AWParnaby/gcm-print.git
 cd gcm-print
 
 # Install dependencies
@@ -224,7 +224,7 @@ MIT
 
 ## Contributing
 
-I created this tool for my personal use, and am unlikely to spend much time updating it. Whilst you are welcome to submit issues and contributions, please keep in mind that I am likely to be sporadic in getting to them!
+I created this tool for use in a research project that has concluded, and am unlikely to spend much time updating it. Whilst you are welcome to submit issues and contributions, please keep in mind that I am likely to be sporadic in getting to them.
 
 ## Support
 
